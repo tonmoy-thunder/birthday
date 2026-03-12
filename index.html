@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Pritom! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-body"></div>
+            </div>
+            <p class="loader-text">Preparing something special...</p>
+        </div>
+    </div>
+
+    <!-- Floating Elements Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Floating Balloons -->
+    <div class="balloons-container" id="balloons"></div>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="sparkle-wrapper">
+                <div class="hero-badge">🎂 Birthday Special 🎂</div>
+                <h1 class="hero-title">
+                    <span class="title-line">Happy</span>
+                    <span class="title-line highlight">Birthday!</span>
+                </h1>
+                <div class="hero-name">
+                    <span class="name-deco left">✦</span>
+                    <span class="name-text">Pritom</span>
+                    <span class="name-deco right">✦</span>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="gallery-section">
+            <h2 class="section-title">
+                <span class="title-icon">📸</span>
+                Memories
+                <span class="title-icon">📸</span>
+            </h2>
+            <div class="photo-carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="photo-card active">
+                        <div class="photo-frame">
+                            <img src="pritom1.jpg" alt="Pritom" loading="lazy">
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-frame">
+                            <img src="pritom2.jpg" alt="Pritom" loading="lazy">
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-frame">
+                            <img src="pritom3.jpg" alt="Pritom" loading="lazy">
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-frame">
+                            <img src="pritom4.jpg" alt="Pritom" loading="lazy">
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevBtn" aria-label="Previous photo">‹</button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn next" id="nextBtn" aria-label="Next photo">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="wishes-section">
+            <div class="wishes-card">
+                <div class="card-glow"></div>
+                <div class="cake-emoji">🎂</div>
+                <h2 class="wishes-title">Dear Pritom,</h2>
+                <div class="wishes-divider">
+                    <span class="divider-star">⭐</span>
+                </div>
+                <p class="wishes-text">
+                    Wishing you a day filled with love, laughter, and all the happiness 
+                    your heart can hold! 🥳
+                </p>
+                <p class="wishes-text">
+                    May this new year of your life bring you closer to all your dreams 
+                    and fill every moment with joy and wonderful surprises! 🌟
+                </p>
+                <p class="wishes-text">
+                    You're an amazing person and you deserve all the best things 
+                    life has to offer. Keep shining bright! ✨
+                </p>
+                <div class="wishes-signature">
+                    <span>With lots of love & wishes</span>
+                    <span class="heart-beat">❤️</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cake Section -->
+        <section class="cake-section">
+            <h2 class="section-title">
+                <span class="title-icon">🎉</span>
+                Make a Wish!
+                <span class="title-icon">🎉</span>
+            </h2>
+            <div class="cake-container" id="cakeContainer">
+                <div class="cake">
+                    <div class="candle-row">
+                        <div class="candle"><div class="flame" id="flame1"></div></div>
+                        <div class="candle"><div class="flame" id="flame2"></div></div>
+                        <div class="candle"><div class="flame" id="flame3"></div></div>
+                    </div>
+                    <div class="cake-layer layer-top"></div>
+                    <div class="cake-layer layer-mid"></div>
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-plate"></div>
+                </div>
+                <button class="blow-btn" id="blowBtn">🌬️ Blow the Candles!</button>
+                <div class="wish-reveal" id="wishReveal">
+                    <p>🎊 Happy Birthday Pritom! 🎊</p>
+                    <div class="fireworks" id="fireworks"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect Section -->
+        <section class="connect-section">
+            <h2 class="section-title light">
+                <span class="title-icon">🎈</span>
+                Wish Pritom!
+                <span class="title-icon">🎈</span>
+            </h2>
+            <a href="https://www.facebook.com/pritom.roy.855117" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="fb-btn">
+                <svg class="fb-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+                <span>Wish on Facebook</span>
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-hearts">
+                <span>❤️</span><span>🧡</span><span>💛</span><span>💚</span><span>💙</span><span>💜</span>
+            </div>
+            <p class="footer-text">Made with love for Pritom's special day 🎂</p>
+        </footer>
+    </main>
+
+    <!-- Background Music Toggle -->
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+        🎵
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
